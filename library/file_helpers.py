@@ -25,8 +25,6 @@ def make_sort_books(list):
 #sort books by year
 def sort_books(books):
     b = sorted(books, key=lambda x: x.year, reverse=False)
-    for c in b:
-        print(c.__str__())
     return b
 
 #helper to create table
